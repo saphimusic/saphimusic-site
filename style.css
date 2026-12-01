@@ -457,7 +457,7 @@ nav a:hover::after {
     position: relative; 
     max-width: 800px;
     margin: 40px auto 80px auto;
-    background: #ffffff;
+    background: rgba(255, 255, 255, 0.85);
     border: 1px solid #000;
     box-shadow: 2px 2px 0px #000;
     z-index: 1;
@@ -683,7 +683,7 @@ nav a:hover::after {
     flex: 1;                 /* Makes all 3 boxes equal width */
     min-width: 280px;        /* Prevents them from getting too skinny */
     max-width: 350px;
-    background: #ffffff;
+    background: rgba(255, 255, 255, 0.85);
     border: 1px solid #000;
     text-decoration: none;
     display: flex;
