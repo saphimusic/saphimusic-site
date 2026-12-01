@@ -18,13 +18,16 @@ html {
 }
 
 body {
-    background-color: var(--paper);
+    /* Layers read from top to bottom: your transparent wallpaper first, then your background color */
+    background: 
+        url('bowling alley.png') repeat, 
+        var(--paper);
+    
     color: var(--ink);
     font-family: 'Inter', sans-serif;
     margin: 0;
     padding: 0;
     overflow-x: hidden;
-    /* Added to ensure the taskbar doesn't cover content later */
     padding-bottom: 50px; 
 }
 
