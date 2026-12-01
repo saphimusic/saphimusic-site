@@ -20,7 +20,7 @@ html {
 body {
     /* Layers read from top to bottom: your transparent wallpaper first, then your background color */
     background: 
-        url('bowling alley.png') repeat, 
+        url('assets/bowling alley.png') repeat, 
         var(--paper);
     
     color: var(--ink);
