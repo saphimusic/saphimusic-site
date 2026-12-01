@@ -836,7 +836,7 @@ nav a:hover::after {
 .explorer-window {
     max-width: 1000px;
     margin: 60px auto;
-    background: #fff;
+   background: rgba(255, 255, 255, 0.85);
     border: 1px solid #000;
     box-shadow: 4px 4px 0px #000;
 }
