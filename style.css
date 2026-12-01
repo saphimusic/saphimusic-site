@@ -179,7 +179,7 @@ nav a:hover::after {
 
 /* THE WINDOWS (Now standard across the site) */
 .logo-window, .journal-entry, .hero-image-wrapper {
-    background: #ffffff;
+    background: rgba(255, 255, 255, 0.85);;
     border: 1px solid #000;
     box-shadow: 4px 4px 0px #000;
     display: flex;
